@@ -1,0 +1,89 @@
+i have a pure BI project&#x20;
+
+the professor gave us this specification document (attached)&#x20;
+
+and this is the project dataset that i choosed : [https://www.kaggle.com/datasets/nelgiriyewithana/global-youtube-statistics-2023](https://www.kaggle.com/datasets/nelgiriyewithana/global-youtube-statistics-2023)
+
+
+
+
+
+| rank | Youtuber                   | subscribers | video views  | category         | Title                      | uploads | Country       | Abbreviation | channel_type  | video_views_rank | country_rank | channel_type_rank | video_views_for_the_last_30_days | lowest_monthly_earnings | highest_monthly_earnings | lowest_yearly_earnings | highest_yearly_earnings | subscribers_for_last_30_days | created_year | created_month | created_date | Gross tertiary education enrollment (%) | Population | Unemployment rate | Urban_population | Latitude  | Longitude  |
+| ---- | -------------------------- | ----------- | ------------ | ---------------- | -------------------------- | ------- | ------------- | ------------ | ------------- | ---------------- | ------------ | ----------------- | -------------------------------- | ----------------------- | ------------------------ | ---------------------- | ----------------------- | ---------------------------- | ------------ | ------------- | ------------ | --------------------------------------- | ---------- | ----------------- | ---------------- | --------- | ---------- |
+| 1    | T-Series                   | 245000000   | 228000000000 | Music            | T-Series                   | 20082   | India         | IN           | Music         | 1                | 1            | 1                 | 2258000000                       | 564600                  | 9000000                  | 6800000                | 108400000               | 2000000                      | 2006         | Mar           | 13           | 28.1                                    | 1366417754 | 5.36              | 471031528        | 20.593684 | 78.96288   |
+| 2    | YouTube Movies             | 170000000   | 0            | Film & Animation | youtubemovies              | 1       | United States | US           | Games         | 4055159          | 7670         | 7423              | 12                               | 0                       | 0.05                     | 0.04                   | 0.58                    | nan                          | 2006         | Mar           | 5            | 88.2                                    | 328239523  | 14.7              | 270663028        | 37.09024  | -95.712891 |
+| 3    | MrBeast                    | 166000000   | 28368841870  | Entertainment    | MrBeast                    | 741     | United States | US           | Entertainment | 48               | 1            | 1                 | 1348000000                       | 337000                  | 5400000                  | 4000000                | 64700000                | 8000000                      | 2012         | Feb           | 20           | 88.2                                    | 328239523  | 14.7              | 270663028        | 37.09024  | -95.712891 |
+| 4    | Cocomelon - Nursery Rhymes | 162000000   | 164000000000 | Education        | Cocomelon - Nursery Rhymes | 966     | United States | US           | Education     | 2                | 2            | 1                 | 1975000000                       | 493800                  | 7900000                  | 5900000                | 94800000                | 1000000                      | 2006         | Sep           | 1            | 88.2                                    | 328239523  | 14.7              | 270663028        | 37.09024  | -95.712891 |
+| 5    | SET India                  | 159000000   | 148000000000 | Shows            | SET India                  | 116536  | India         | IN           | Entertainment | 3                | 2            | 2                 | 1824000000                       | 455900                  | 7300000                  | 5500000                | 87500000                | 1000000                      | 2006         | Sep           | 20           | 28.1                                    | 1366417754 | 5.36              | 471031528        | 20.593684 | 78.96288   |
+| 6    | Music                      | 119000000   | 0            | nan              | Music                      | 0       | nan           | nan          | Music         | 4057944          | nan          | nan               | nan                              | 0                       | 0                        | 0                      | 0                       | nan                          | 2013         | Sep           | 24           | nan                                     | nan        | nan               | nan              | nan       | nan        |
+| 7    | ýýý Kids Diana Show        | 112000000   | 93247040539  | People & Blogs   | ýýý Kids Diana Show        | 1111    | United States | US           | Entertainment | 5                | 3            | 3                 | 731674000                        | 182900                  | 2900000                  | 2200000                | 35100000                | nan                          | 2015         | May           | 12           | 88.2                                    | 328239523  | 14.7              | 270663028        | 37.09024  | -95.712891 |
+| 8    | PewDiePie                  | 111000000   | 29058044447  | Gaming           | PewDiePie                  | 4716    | Japan         | JP           | Entertainment | 44               | 1            | 4                 | 39184000                         | 9800                    | 156700                   | 117600                 | 1900000                 | nan                          | 2010         | Apr           | 29           | 63.2                                    | 126226568  | 2.29              | 115782416        | 36.204824 | 138.252924 |
+| 9    | Like Nastya                | 106000000   | 90479060027  | People & Blogs   | Like Nastya Vlog           | 493     | Russia        | RU           | People        | 630              | 5            | 25                | 48947000                         | 12200                   | 195800                   | 146800                 | 2300000                 | 100000                       | 2016         | Jan           | 14           | 81.9                                    | 144373535  | 4.59              | 107683889        | 61.52401  | 105.318756 |
+| 10   | Vlad and Niki              | 98900000    | 77180169894  | Entertainment    | Vlad and Niki              | 574     | United States | US           | Entertainment | 8                | 5            | 6                 | 580574000                        | 145100                  | 2300000                  | 1700000                | 27900000                | 600000                       | 2018         | Apr           | 23           | 88.2                                    | 328239523  | 14.7              | 270663028        | 37.09024  | -95.712891 |
+| 11   | Zee Music Company          | 96700000    | 57856289381  | Music            | Zee Music Company          | 8548    | India         | IN           | Music         | 12               | 3            | 2                 | 803613000                        | 200900                  | 3200000                  | 2400000                | 38600000                | 1100000                      | 2014         | Mar           | 12           | 28.1                                    | 1366417754 | 5.36              | 471031528        | 20.593684 | 78.96288   |
+| 12   | WWE                        | 96000000    | 77428473662  | Sports           | WWE                        | 70127   | United States | US           | Sports        | 7                | 6            | 1                 | 714614000                        | 178700                  | 2900000                  | 2100000                | 34300000                | 600000                       | 2007         | May           | 11           | 88.2                                    | 328239523  | 14.7              | 270663028        | 37.09024  | -95.712891 |
+
+
+
+
+
+i actually worked on a complete notebook but i don't know whether al requirements are done or not, or it can be developed more&#x20;
+
+here you are the notebook attached&#x20;
+
+the professor insists on very important things :
+
+- it BI not AI
+- THE BI RULES (not AI rules), from the guide. Obligatory.
+- &#x20;An unusual value is not necessarily an error. Keep the original data, show the evidence, measure the effect on the KPIs, and correct only when the logic is clear and can be written in one sentence.
+- Never delete rows because of missing values. Never fill missing values with mean, median, mode, zero, False, or from neighbouring rows. A missing value stays missing, or becomes a visible label such as Unknown. A value may be rebuilt only from an exact formula or from a lookup with no conflicts.
+- &#x20;A ratio such as views per upload is left missing when the denominator is 0 or missing. Never replace it with 0.
+- A zero that may mean "not available" (for example earnings): investigate with evidence first, explain the decision in two sentences, and ask me before applying it.
+- A corrupted channel name cannot be repaired. Do not guess the real name. Keep it and say so.
+- &#x20;Outliers are never deleted, capped or transformed. At most, add a True/False flag column. A very large subscriber count is not an error here.
+- &#x20;No scaling or normalisation, no encoding of categories as numbers, no log transform, no PCA, no resampling, no feature selection, no dropping columns because they look useless, no machine learning, no scikit-learn.
+- &#x20;No correlation matrix and no heatmap. Use counts, group summaries and scatter plots.
+- &#x20;Do not use dropna, fillna, interpolate, ffill, bfill. The only accepted use of the word dropna is dropna=False inside value_counts or nunique so that missing values stay visible.
+- no AI preparation, no sclaer, no standardization, no encoding .
+
+
+
+
+
+HOW THE NOTEBOOK MUST LOOK (very important)\
+Cells:\
+&#x20;\- One purpose per cell. Every code cell is at most 12 lines, including cleaning functions. If it is longer, split it, or split the function in two simpler ones.\
+&#x20;\- Each investigation cell is followed by a short Markdown cell interpreting the real output in the first person ("I noticed that...", "this means...", "so I decided to..."): 2 to 4 sentences in plain paragraphs, no tables, no bold, no bullet lists. Write it only after running the cell and reading the output. Never guess an output.\
+&#x20;\- Investigation, correction and verification are three separate cells.\
+&#x20;\- Tables built by code (the summary table, the before/after table) must also respect the 12-line limit: build them in two or three small cells if needed.\
+&#x20;\- Import libraries in the cell where they are first needed, with one sentence on why. The first code cell only imports pandas. If the file is not UTF-8, load it with the right encoding and explain why in the markdown.\
+Code:\
+&#x20;\- Plain pandas I can explain: isnull().sum(), value_counts(dropna=False), str.strip(), str.replace(), to_numeric, to_datetime, groupby, loc, assert.\
+&#x20;\- The specification asks for cleaning functions, so write them, but simple: named in plain words such as clean_channel_year or clean_earnings, taking a dataframe and returning a new one, one-line docstring, working on a copy. df_raw is never modified.\
+&#x20;\- No classes, no type hints, no decorators, no log lists, no helper frameworks, no nested comprehensions, no long method chains, no clever one-liners.\
+Voice:\
+&#x20;\- Natural first-person student English, short sentences, direct. It may sound plain. That is fine.\
+&#x20;\- Avoid vocabulary that looks machine-written: robust, comprehensive, leverage, seamless, pipeline, orchestrate, ensure, crucial, delve, furthermore, holistic, framework, decision gate, traceability, frozen, honest. No emojis. No heavy bold. No long intro paragraphs.\
+&#x20;\- Do not present the author as a BI expert. Show reasoning and decisions, not jargon.
+
+
+
+- WHAT THE NOTEBOOK MUST CONTAIN (only this)\
+  Cell 1, a Markdown project specification, like my friend's first cell: title, context, problem statement, general objective, specific objectives, dataset description, source and Kaggle URL (give the license only if the Kaggle page states it, otherwise write nothing about it), tools. No code, and no dimensions or statistics before inspecting the file: separate what I expect from what I verify later.\
+  Step A, in Markdown cells, before any cleaning code:\
+  &#x20;\- Context and business problem, short, with the decision-maker.\
+  &#x20;\- At least 15 requirements numbered B01 to B15 or more, grouped by analytical axes (for example audience, content, geography, monetisation, activity and growth, channel age, data quality), each concrete and measurable. Propose them and wait for my approval.\
+  &#x20;\- A table of at least 5 KPIs: name, exact formula, unit, requirements covered.\
+  &#x20;\- A table of at least 6 planned Power BI visuals: chart type, axes and measures, requirements covered.\
+  &#x20;\- A table linking each requirement to the cleaning step that makes it possible. Plain table, no codes or IDs.\
+  Step B, quality audit on the raw data, with numbers: missing values, placeholders, duplicates, wrong types, encoding problems, inconsistent text, impossible or suspicious values, consistency between related columns, distributions, with a few simple charts. End with one small summary table: problem, column, number of rows affected, built from the numbers already printed. Numbers must exist before any cleaning function is written.\
+  Step C, the cleaning functions: modular, simple, one function per problem found in Step B, each applied in its own cell and checked in the next cell.\
+  Step D: a before/after comparison table, quality checks written as simple assert lines, and the export of the cleaned CSV for Power BI. A second CSV of rejected rows only if some rows really cannot be used, with a plain sentence in a column called reason (for example: quantity missing). \
+  A short final conclusion: 6 to 8 lines in plain paragraphs, with the main findings and the limits of the data.\
+  That is all. No Step E, no Power BI handoff or data dictionary table, no KPI preview, no extra analysis, no extra sections. Use hierarchical Markdown headings. Everything executed with outputs visible.
+
+
+
+
+
+the notebook is in your hands, check all cell, all cells' outputs, all obsevations, all markdowns, check the flow and the logic behind the cells placement, and check if the notebook is responding to all requirement or not, check if it needs more visuals .. etc&#x20;
